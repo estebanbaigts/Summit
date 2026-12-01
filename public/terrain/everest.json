@@ -1,0 +1,22 @@
+{
+ "id": "everest",
+ "center": [
+  27.982,
+  86.885
+ ],
+ "sizeMeters": 18000,
+ "levels": {
+  "256": {
+   "min": 4288.337891594923,
+   "max": 8740.400386868181
+  },
+  "1024": {
+   "min": 4283.199136032463,
+   "max": 8748.660471410734
+  }
+ },
+ "sourceZoom": 13,
+ "metersPerPixel": 17.578125,
+ "source": "AWS Open Data Terrain Tiles (Terrarium) — SRTM, GMTED2010, ETOPO1, USGS NED and others",
+ "generated": "2026-11-30"
+}

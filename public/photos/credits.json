@@ -1,0 +1,74 @@
+{
+ "everest": {
+  "file": "Mt._Everest_from_Gokyo_Ri_November_5,_2012.jpg",
+  "author": "Rdevany",
+  "licence": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Mt._Everest_from_Gokyo_Ri_November_5%2C_2012.jpg"
+ },
+ "k2": {
+  "file": "Chogori.jpg",
+  "author": "Zacharie Grossen",
+  "licence": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Chogori.jpg"
+ },
+ "aconcagua": {
+  "file": "Aconcagua2016.jpg",
+  "author": "Bjørn Christian Tørrissen",
+  "licence": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Aconcagua2016.jpg"
+ },
+ "denali": {
+  "file": "Wonder_Lake_and_Denali.jpg",
+  "author": "Denali National Park and Preserve",
+  "licence": "CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Wonder_Lake_and_Denali.jpg"
+ },
+ "kilimanjaro": {
+  "file": "Kilimanjaro_from_Amboseli.jpg",
+  "author": "Sergey Pesterev",
+  "licence": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Kilimanjaro_from_Amboseli.jpg"
+ },
+ "montblanc": {
+  "file": "Mont_Blanc_Aiguille.jpg",
+  "author": "Hseugut",
+  "licence": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Mont_Blanc_Aiguille.jpg"
+ },
+ "matterhorn": {
+  "file": "Matterhorn_from_Domhütte_-_2.jpg",
+  "author": "Photo: chil, on Camptocamp.org Derivative work:Zacharie Grossen",
+  "licence": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Matterhorn_from_Domh%C3%BCtte_-_2.jpg"
+ },
+ "fuji": {
+  "file": "View_of_Mount_Fuji_from_Ōwakudani_20211202.jpg",
+  "author": "Suicasmo",
+  "licence": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:View_of_Mount_Fuji_from_%C5%8Cwakudani_20211202.jpg"
+ },
+ "elbrus": {
+  "file": "Mount_Elbrus_(cropped).jpg",
+  "author": "English: Aleksandr MarkinРусский: Александр Маркин",
+  "licence": "CC BY-SA 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Mount_Elbrus_(cropped).jpg"
+ },
+ "vinson": {
+  "file": "Mount_Vinson_from_NW_at_Vinson_Plateau_by_Christian_Stangl_(flickr).jpg",
+  "author": "Christian Stangl",
+  "licence": "CC BY-SA 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Mount_Vinson_from_NW_at_Vinson_Plateau_by_Christian_Stangl_(flickr).jpg"
+ },
+ "toubkal": {
+  "file": "My_Toubkal.jpg",
+  "author": "SimonKing74",
+  "licence": "CC0 / Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:My_Toubkal.jpg"
+ },
+ "cook": {
+  "file": "Aoraki_Mount_Cook.JPG",
+  "author": "C.M. Lynch (talk · contribs)",
+  "licence": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Aoraki_Mount_Cook.JPG"
+ }
+}

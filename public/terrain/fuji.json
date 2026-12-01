@@ -1,0 +1,22 @@
+{
+ "id": "fuji",
+ "center": [
+  35.3606,
+  138.7274
+ ],
+ "sizeMeters": 32000,
+ "levels": {
+  "256": {
+   "min": 106.07475994440304,
+   "max": 3711.524039911946
+  },
+  "1024": {
+   "min": 103.43349237546119,
+   "max": 3751.538691828332
+  }
+ },
+ "sourceZoom": 12,
+ "metersPerPixel": 31.25,
+ "source": "AWS Open Data Terrain Tiles (Terrarium) — SRTM, GMTED2010, ETOPO1, USGS NED and others",
+ "generated": "2026-11-30"
+}

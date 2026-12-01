@@ -1,0 +1,22 @@
+{
+ "id": "vinson",
+ "center": [
+  -78.55,
+  -85.6
+ ],
+ "sizeMeters": 30000,
+ "levels": {
+  "256": {
+   "min": 1119.3409491659186,
+   "max": 4236.224768845075
+  },
+  "1024": {
+   "min": 1225.8836713377848,
+   "max": 3372.595044162944
+  }
+ },
+ "sourceZoom": 11,
+ "metersPerPixel": 29.296875,
+ "source": "AWS Open Data Terrain Tiles (Terrarium) — SRTM, GMTED2010, ETOPO1, USGS NED and others",
+ "generated": "2026-11-30"
+}

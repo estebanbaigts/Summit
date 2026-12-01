@@ -1,0 +1,22 @@
+{
+ "id": "k2",
+ "center": [
+  35.86,
+  76.51
+ ],
+ "sizeMeters": 18000,
+ "levels": {
+  "256": {
+   "min": 3902.7695722291282,
+   "max": 8548.066936303898
+  },
+  "1024": {
+   "min": 3905.2104779656393,
+   "max": 8575.003116236954
+  }
+ },
+ "sourceZoom": 13,
+ "metersPerPixel": 17.578125,
+ "source": "AWS Open Data Terrain Tiles (Terrarium) — SRTM, GMTED2010, ETOPO1, USGS NED and others",
+ "generated": "2026-11-30"
+}

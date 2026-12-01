@@ -1,0 +1,22 @@
+{
+ "id": "montblanc",
+ "center": [
+  45.86,
+  6.85
+ ],
+ "sizeMeters": 22000,
+ "levels": {
+  "256": {
+   "min": 577.5526405063868,
+   "max": 4786.411869749467
+  },
+  "1024": {
+   "min": 576.2856571302691,
+   "max": 4789.029758714467
+  }
+ },
+ "sourceZoom": 13,
+ "metersPerPixel": 21.484375,
+ "source": "AWS Open Data Terrain Tiles (Terrarium) — SRTM, GMTED2010, ETOPO1, USGS NED and others",
+ "generated": "2026-11-30"
+}

@@ -1,0 +1,22 @@
+{
+ "id": "toubkal",
+ "center": [
+  31.085,
+  -7.92
+ ],
+ "sizeMeters": 20000,
+ "levels": {
+  "256": {
+   "min": 1206.6837865538125,
+   "max": 4135.4029103380435
+  },
+  "1024": {
+   "min": 1180.7307998123101,
+   "max": 4157.27288849556
+  }
+ },
+ "sourceZoom": 13,
+ "metersPerPixel": 19.53125,
+ "source": "AWS Open Data Terrain Tiles (Terrarium) — SRTM, GMTED2010, ETOPO1, USGS NED and others",
+ "generated": "2026-11-30"
+}

@@ -1,0 +1,22 @@
+{
+ "id": "aconcagua",
+ "center": [
+  -32.645,
+  -70.04
+ ],
+ "sizeMeters": 20000,
+ "levels": {
+  "256": {
+   "min": 3433.8208206609515,
+   "max": 6920.366183289003
+  },
+  "1024": {
+   "min": 3430.5552562471717,
+   "max": 6941.8967876982
+  }
+ },
+ "sourceZoom": 13,
+ "metersPerPixel": 19.53125,
+ "source": "AWS Open Data Terrain Tiles (Terrarium) — SRTM, GMTED2010, ETOPO1, USGS NED and others",
+ "generated": "2026-11-30"
+}

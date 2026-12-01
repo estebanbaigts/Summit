@@ -1,0 +1,22 @@
+{
+ "id": "elbrus",
+ "center": [
+  43.34,
+  42.45
+ ],
+ "sizeMeters": 20000,
+ "levels": {
+  "256": {
+   "min": 2053.8895173936244,
+   "max": 5621.990925141898
+  },
+  "1024": {
+   "min": 2037.5546835407847,
+   "max": 5629.9913825328695
+  }
+ },
+ "sourceZoom": 13,
+ "metersPerPixel": 19.53125,
+ "source": "AWS Open Data Terrain Tiles (Terrarium) — SRTM, GMTED2010, ETOPO1, USGS NED and others",
+ "generated": "2026-11-30"
+}
