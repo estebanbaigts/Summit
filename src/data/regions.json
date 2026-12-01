@@ -1,0 +1,14 @@
+{
+  "everest": {"wiki": "Mount_Everest", "lat": 27.98833, "lon": 86.92528, "center": [27.982, 86.885], "sizeKm": 18},
+  "k2": {"wiki": "K2", "lat": 35.8825, "lon": 76.51333, "center": [35.86, 76.51], "sizeKm": 18},
+  "aconcagua": {"wiki": "Aconcagua", "lat": -32.65306, "lon": -70.01167, "center": [-32.645, -70.04], "sizeKm": 20},
+  "denali": {"wiki": "Denali", "lat": 63.06917, "lon": -151.00639, "center": [63.05, -151.05], "sizeKm": 26},
+  "kilimanjaro": {"wiki": "Mount_Kilimanjaro", "lat": -3.07583, "lon": 37.35333, "center": [-3.09, 37.34], "sizeKm": 44},
+  "montblanc": {"wiki": "Mont_Blanc", "lat": 45.83278, "lon": 6.865, "center": [45.86, 6.85], "sizeKm": 22},
+  "matterhorn": {"wiki": "Matterhorn", "lat": 45.97639, "lon": 7.65861, "center": [45.99, 7.69], "sizeKm": 16},
+  "fuji": {"wiki": "Mount_Fuji", "lat": 35.36083, "lon": 138.7275, "center": [35.3606, 138.7274], "sizeKm": 32},
+  "elbrus": {"wiki": "Mount_Elbrus", "lat": 43.355, "lon": 42.43917, "center": [43.34, 42.45], "sizeKm": 20},
+  "vinson": {"wiki": "Vinson_Massif", "lat": -78.5256, "lon": -85.6172, "center": [-78.55, -85.6], "sizeKm": 30},
+  "toubkal": {"wiki": "Toubkal", "lat": 31.05963, "lon": -7.91513, "center": [31.085, -7.92], "sizeKm": 20},
+  "cook": {"wiki": "Aoraki_/_Mount_Cook", "lat": -43.595, "lon": 170.14194, "center": [-43.6, 170.13], "sizeKm": 20}
+}
