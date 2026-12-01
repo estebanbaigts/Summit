@@ -1,0 +1,13 @@
+# dependencies and build output
+node_modules/
+dist/
+*.tsbuildinfo
+
+# elevation tile cache used by scripts/build-terrain.mjs
+.cache/
+
+# local artefact export
+summit-artifact.html
+
+.DS_Store
+*.log
